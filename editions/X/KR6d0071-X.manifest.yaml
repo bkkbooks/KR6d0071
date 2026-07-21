@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0071_000-X.yaml, hash: 'sha256:6148aefc924cee4d0b31b50426171bc24e0b269fb1d8d55473edfa008cca9737'}
+  - {seq: 0, filename: KR6d0071_000-X.yaml, hash: 'sha256:02b362c336e3e464cef322002f63678b8d4e1018b5b7d1e63dadefa83772fa7b'}
   - {seq: 1, filename: KR6d0071_001-X.yaml, hash: 'sha256:32897323c7aa9f3735059053f35e0da9ced17e4aa633a3f0b6a2c0f7c4694eed'}
   - {seq: 2, filename: KR6d0071_002-X.yaml, hash: 'sha256:f8c744d056787168e1ff31ee378c66e99ee5521e70989ac342b56d088ea80cfc'}
   - {seq: 3, filename: KR6d0071_003-X.yaml, hash: 'sha256:3fa186e88933c414712ee9d77ee7fc9d5d9f7e03cd82798289b37c721b515e44'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6d0071_009-X.yaml, hash: 'sha256:20a4a6ae66dceb0282d3c4be8a7f9752368870f123afcbfdc7c5fe0f49c8cc81'}
   - {seq: 10, filename: KR6d0071_010-X.yaml, hash: 'sha256:14e2858e1702c97926bc41468bc567b5ad46cbabd658b58c6fe1377c4427796a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0071_000-X.markers.yaml, hash: 'sha256:4c4bd22620ea8d92ebe833b523cfcec8b0e6666037fe614d75b745d7b07de122'}
+  - {seq: 0, role: markers, filename: assets/KR6d0071_000-X.markers.yaml, hash: 'sha256:123615569c17f4c77e5bd8ad0650b95b9b11a0d074dead9a8783964adedb29c5'}
   - {seq: 1, role: markers, filename: assets/KR6d0071_001-X.markers.yaml, hash: 'sha256:6d840aaad59eb2b9bfc044199a7b378bdb5a9ffa7e87170a22c50a37b67b9341'}
   - {seq: 2, role: markers, filename: assets/KR6d0071_002-X.markers.yaml, hash: 'sha256:22c3de730850b56a376180f906dd1af24b380133a47a4ddd835dba76900030ed'}
   - {seq: 3, role: markers, filename: assets/KR6d0071_003-X.markers.yaml, hash: 'sha256:4dc6cce8e248431363dd376a9b9b741c4f7f7bca2068ffa541aa350117e119c3'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0071_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 605-A 刻註法華經序
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0071_X_000-mulu-2
     span:
-    - front
+    - body
     - 488
     - 488
   label: No. 605-B 註妙法蓮華經序
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0071_X_000-mulu-3
     span:
-    - front
+    - body
     - 1128
     - 1128
   label: 目次
@@ -483,4 +483,4 @@ table_of_contents:
   label: 普賢菩薩勸發品第二十八
   type: mulu
   level: 1
-hash: sha256:f03bcc931b0ac0431ea611ef036faa9b386d50740840e9099f3f69de778e3857
+hash: sha256:7f79c459ee5c04528eb4ad71bcf57debcccf9dbcc176ba0b86f7047dcc9a8ddf
